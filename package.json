@@ -1,0 +1,26 @@
+{
+  "name": "sonocyte",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One living cell in a drop of medium, held in mid air between two domes of 40 kHz emitters, built in code and running live in three.js on a 25 second loop.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --dev",
+    "capture": "node tools/capture.mjs",
+    "plates": "node tools/plates.mjs",
+    "sound": "python3 sound/synth.py",
+    "maps": "python3 tools/cellmaps.py your-cell.png terminal/assets/cell"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource/jetbrains-mono": "5.3.0",
+    "esbuild": "0.28.2",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

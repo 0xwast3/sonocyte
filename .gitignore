@@ -1,0 +1,9 @@
+node_modules
+out/
+frames/
+sound/*.wav
+sound/*.npy
+__pycache__/
+.DS_Store
+dev/
+docs/media/*.mp4
