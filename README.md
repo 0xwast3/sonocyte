@@ -147,4 +147,4 @@ Every sound is made in `sound/synth.py` from sines, saws and noise: `pip install
 
 Built with [three.js](https://threejs.org) (MIT). Fonts: Inter and JetBrains Mono (SIL Open Font License), embedded in the file. The Gemini and GitHub marks in the corner belong to their owners.
 
-MIT licence.
+Made by [@0xwast3](https://x.com/0xwast3). MIT licence.
